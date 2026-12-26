@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light" />
+    <link rel="icon" href="data:," />
+    <title>Achados Shopee — Loja</title>
+    <meta name="description" content="Achados e promoções com link direto pra Shopee. #publi" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --orange: #ee4d2d;
+        --orange-dark: #d63f21;
+        --orange-soft: #fff1ec;
+        --bg: #f6f6f6;
+        --card: #ffffff;
+        --text: #222222;
+        --muted: #666666;
+        --faint: #999999;
+        --line: #eeeeee;
+        --radius: 16px;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--text);
+        font-family: "Archivo", system-ui, -apple-system, "Segoe UI", sans-serif;
+        -webkit-font-smoothing: antialiased;
+        padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
+      }
+      .wrap { width: min(1080px, 100% - 2rem); margin-inline: auto; }
+
+      header {
+        background: linear-gradient(180deg, #f53d2d 0%, var(--orange) 100%);
+        color: #fff;
+        text-align: center;
+        padding: 2.2rem 1rem 3.4rem;
+      }
+      .logo {
+        width: 78px; height: 78px; margin: 0 auto 0.9rem;
+        display: grid; place-items: center;
+        background: #fff; border-radius: 50%;
+        box-shadow: 0 10px 26px rgba(0, 0, 0, 0.18);
+      }
+      .logo svg { width: 44px; height: 44px; }
+      h1 { margin: 0; font-size: clamp(1.9rem, 6.5vw, 2.9rem); font-weight: 900; letter-spacing: -0.02em; line-height: 1.05; }
+      .handle { margin: 0.45rem 0 0; font-size: 1rem; font-weight: 700; opacity: 0.92; }
+      .tagline { margin: 0.3rem 0 0; font-size: 0.98rem; font-weight: 600; opacity: 0.85; }
+
+      main { margin-top: -2.1rem; padding-bottom: 2.6rem; }
+      .publi {
+        width: fit-content; margin: 0 auto 1.4rem;
+        display: flex; align-items: center; justify-content: center;
+        background: var(--card); border: 1px solid #ffd9cd;
+        border-radius: 999px; padding: 0.45rem 1rem;
+        font-size: 0.92rem; line-height: 1.45; color: var(--muted);
+        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+      }
+      .publi strong { color: var(--orange); font-weight: 900; white-space: nowrap; }
+
+      .grid {
+        display: grid; gap: 1.1rem;
+        grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 360px));
+        justify-content: center;
+        max-width: 1080px; margin-inline: auto;
+      }
+      .product {
+        background: var(--card); border-radius: var(--radius);
+        overflow: hidden; border: 1px solid var(--line);
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.07);
+        display: flex; flex-direction: column;
+      }
+      .photo { position: relative; background: #fff; }
+      .photo img { display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: contain; }
+      .badge {
+        position: absolute; top: 0.8rem; left: 0.8rem;
+        background: var(--orange); color: #fff;
+        font-size: 0.78rem; font-weight: 900; letter-spacing: 0.04em;
+        padding: 0.32rem 0.65rem; border-radius: 999px;
+      }
+      .body { padding: 1.05rem 1.1rem 1.2rem; display: flex; flex-direction: column; gap: 0.35rem; flex: 1; }
+      .body h2 { margin: 0; font-size: 1.22rem; font-weight: 800; line-height: 1.25; }
+      .body p { margin: 0; color: var(--muted); font-size: 0.96rem; line-height: 1.4; }
+      .price { margin-top: 0.55rem; color: var(--orange); font-size: 1.85rem; font-weight: 900; letter-spacing: -0.02em; line-height: 1; }
+      .price small { font-size: 0.95rem; font-weight: 800; }
+      .checked { color: var(--faint); font-size: 0.82rem; font-weight: 600; }
+      .btn {
+        margin-top: 0.9rem;
+        display: flex; align-items: center; justify-content: center; gap: 0.5rem;
+        min-height: 3.2rem; padding: 0.8rem 1rem;
+        background: var(--orange); color: #fff; text-decoration: none;
+        font-size: 1.05rem; font-weight: 900; border-radius: 10px;
+        transition: background 0.15s ease;
+      }
+      .btn:hover, .btn:active { background: var(--orange-dark); }
+      .btn:focus-visible { outline: 3px solid #ffb59f; outline-offset: 2px; }
+      .btn svg { width: 20px; height: 20px; flex: none; }
+
+      footer {
+        text-align: center; color: var(--faint);
+        font-size: 0.85rem; font-weight: 600; line-height: 1.5;
+        padding: 0 1rem 2.4rem;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="logo" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#ee4d2d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M6 7h15l-1.5 9h-12z" fill="#fff1ec" />
+          <path d="M6 7L5 3H2" />
+          <circle cx="9" cy="20" r="1.6" fill="#ee4d2d" stroke="none" />
+          <circle cx="17" cy="20" r="1.6" fill="#ee4d2d" stroke="none" />
+        </svg>
+      </div>
+      <h1>Top Promoções</h1>
+      <p class="handle">@top.promocoesshopee</p>
+      <p class="tagline">Achados baratos, direto no anúncio</p>
+    </header>
+
+    <main class="wrap">
+      <div class="publi">
+        <strong>#publi</strong>
+      </div>
+
+      <section class="grid" aria-label="Produtos">
+        <article class="product">
+          <div class="photo">
+            <span class="badge">DO VÍDEO</span>
+            <img src="assets/ventilador-turbo.jpg" alt="Ventilador turbo de coluna preto" />
+          </div>
+          <div class="body">
+            <h2>Ventilador Turbo de Coluna Ventisol Preto</h2>
+            <p>Vento forte pra espantar o calor</p>
+            <div class="price"><small>R$</small> 247,99</div>
+            <span class="checked">Preço conferido em 26/12/2026 · pode mudar no anúncio</span>
+            <a class="btn" href="https://s.shopee.com.br/6AnfLYKCsm" target="_blank" rel="nofollow sponsored noopener">
+              Ver na Shopee
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17L17 7" /><path d="M8 7h9v9" />
+              </svg>
+            </a>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer>
+      Preços e disponibilidade são da Shopee e podem mudar sem aviso.<br />
+      A compra é feita direto no anúncio, dentro da Shopee.
+    </footer>
+  </body>
+</html>
