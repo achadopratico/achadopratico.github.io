@@ -16,7 +16,12 @@
   main{max-width:1080px;margin:0 auto;padding:22px 16px 40px}
   .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
   .card{background:#fff;border:1px solid #e2e8f0;border-radius:20px;overflow:hidden;box-shadow:0 10px 28px rgba(15,42,82,.10);display:flex;flex-direction:column}
-  .card.featured{grid-column:1/-1;border:3px solid #ffb800}
+  .card.featured{grid-column:1/-1;border:3px solid #ffb800;background:#0f2a52}
+  .card.featured h2{color:#fff;text-align:center}
+  .card.featured .desc{color:#dbe7ff;text-align:center}
+  .card.featured .price{color:#fff;text-align:center}
+  .card.featured .note{color:#dbe7ff;text-align:center}
+  .card.featured .kicker{align-self:center}
   @media(min-width:760px){.card.featured{flex-direction:row}.card.featured .media{flex:0 0 44%}.card.featured .body{justify-content:center}}
   .media{background:#fff;display:flex;align-items:center;justify-content:center;min-height:190px}
   .media img{display:block;width:100%;height:auto;max-height:460px;object-fit:contain}
